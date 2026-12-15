@@ -1,7 +1,9 @@
 {
-  "_copy_without_render": [
-    "*.rst_t"
-  ],
+   "_commit": "9bcf1a4225d41ff99ff3f048568165f38b525daa",
+   "_copy_without_render": [
+     "*.rst_t"
+   ],
+   
   "_jinja2_env_vars": {
     "lstrip_blocks": true,
     "trim_blocks": true
