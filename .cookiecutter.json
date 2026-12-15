@@ -3,7 +3,7 @@
    "_copy_without_render": [
      "*.rst_t"
    ],
-   
+
   "_jinja2_env_vars": {
     "lstrip_blocks": true,
     "trim_blocks": true
