@@ -1,7 +1,7 @@
 {
   "template": "https://github.com/statisticsnorway/ssb-pypitemplate.git",
-  "commit": "57b7b713c78245687a1d5421aba8bf01bead2245",
-  "checkout": "2026.5.27",
+  "commit": "9bcf1a4225d41ff99ff3f048568165f38b525daa",
+  "checkout": "2026.11.11",
   "context": {
     "cookiecutter": {
       "project_name": "ssb-altinn-python",
@@ -26,7 +26,7 @@
         "trim_blocks": true
       },
       "_template": "https://github.com/statisticsnorway/ssb-pypitemplate.git",
-      "_commit": "57b7b713c78245687a1d5421aba8bf01bead2245"
+      "_commit": "9bcf1a4225d41ff99ff3f048568165f38b525daa"
     }
   },
   "directory": null
